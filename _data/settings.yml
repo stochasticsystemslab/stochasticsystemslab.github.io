@@ -21,6 +21,7 @@ courses:
 - {semester: 'Fall 2026', name: 'IE 336: Operations Research – Stochastic Models', url: 'ie336'}
 - {semester: 'Spring 2026', name: 'IE 690: Stochastic Optimal Transport', url: 'ie690-sot'}
 - {semester: 'Spring 2026', name: 'IE 690: Applied Probability for Machine Learning', url: 'ie690-apml'}
+- {semester: 'Spring 2023', name: 'IE 633: Dynamic Programming', url: 'ie633'}
 - {semester: 'Spring 2022', name: 'IE 536: Stochastic Models', url: 'ie536'}
 
 social:
