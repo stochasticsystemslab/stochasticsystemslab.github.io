@@ -23,6 +23,7 @@ courses:
 - {semester: 'Spring 2026', name: 'IE 690: Applied Probability for Machine Learning', url: 'ie690-apml'}
 - {semester: 'Spring 2023', name: 'IE 633: Dynamic Programming', url: 'ie633'}
 - {semester: 'Spring 2022', name: 'IE 536: Stochastic Models', url: 'ie536'}
+- {semester: 'Notes in preparation', name: 'IE 590: Stochastic Networks', url: 'ie590'}
 
 social:
 - {icon: 'linkedin', link: 'https://www.linkedin.com/in/harsha-honnappa-2b74277/'}
