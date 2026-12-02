@@ -18,11 +18,11 @@ people:
 - {title: 'Visiting Student', name: 'Balaji Ramachandran', department: 'Mathematics', institution: 'Indian Institute of Science', institution_address: '315 N. Grant St., West Lafayette IN 47906', phone: '(000) 000-0000', email: 'bramacha at purdue.edu', office: '', image: 'assets/img/br.png', url: ''}
 
 courses:
+- {semester: 'Spring 2027', name: 'IE 633: Dynamic Programming', url: 'ie633'}
 - {semester: 'Fall 2026', name: 'IE 336: Operations Research – Stochastic Models', url: 'ie336'}
 - {semester: 'Spring 2026', name: 'IE 690: Stochastic Optimal Transport', url: 'ie690-sot'}
 - {semester: 'Spring 2026', name: 'IE 690: Applied Probability for Machine Learning', url: 'ie690-apml'}
 - {semester: 'Spring 2025', name: 'IE 590: Stochastic Networks', url: 'ie590'}
-- {semester: 'Spring 2023', name: 'IE 633: Dynamic Programming', url: 'ie633'}
 - {semester: 'Spring 2022', name: 'IE 536: Stochastic Models', url: 'ie536'}
 
 social:
